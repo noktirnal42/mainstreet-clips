@@ -1,6 +1,6 @@
 # MainStreet Clips
 
-MainStreet Clips helps local businesses turn selected photos and videos into short, reviewed marketing clips for social channels.
+MainStreet Clips helps local businesses turn selected photos and videos into short, reviewed marketing clips for social channels, with an edge-to-edge camera for capturing new footage.
 
 ## Links
 
